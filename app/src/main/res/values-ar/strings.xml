@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Homework02adv....Saja srour</string>
+
+    <string name="article_title">النظام الشمسي</string>
+    <string name="article_body">يتكون نظامنا الشمسي من نجمنا المركزي الشمس، وكل ما يرتبط به بقوة الجاذبية. تدور ثمانية كواكب حول شمسنا، ترافقها الأقمار والمذنبات وملايين الكويكبات. لكل عالم طابعه الخاص، من السهول الصخرية الحارقة إلى عمالقة الغاز الدوامية.</string>
+    <string name="chip_planets">٨ كواكب</string>
+    <string name="chip_age">٤٫٦ مليار سنة</string>
+    <string name="chip_star">نجم واحد</string>
+
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_subtitle">اجعله يناسبك</string>
+    <string name="language_label">اللغة</string>
+    <string name="lang_english">الإنجليزية</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="text_size_label">حجم النص</string>
+    <string name="size_small">صغير</string>
+    <string name="size_medium">متوسط</string>
+    <string name="size_large">كبير</string>
+    <string name="preview_label">إضاءة...</string>
+    <string name="preview_text">الكون شاسع ومليء بالروائع والأسرار.</string>
+    <string name="saved_message">تم حفظ التفضيلات</string>
+</resources>

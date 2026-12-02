@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Homework02adv....Saja srour</string>
+
+    <string name="article_title">The Solar System</string>
+    <string name="article_body">Our solar system consists of the Sun and
+        everything bound to it by gravity. Eight planets travel around our
+        central star, accompanied by moons, comets, and countless asteroids.
+        Each world has its own unique landscape, from scorching rocky
+        plains to swirling gas giants.</string>
+
+    <string name="chip_planets">8 planets</string>
+    <string name="chip_age">4.6B yrs</string>
+    <string name="chip_star">1 star</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Make it yours</string>
+    <string name="language_label">Language</string>
+    <string name="lang_english">English</string>
+    <string name="lang_arabic">Arabic</string>
+    <string name="text_size_label">Text size</string>
+    <string name="size_small">Small</string>
+    <string name="size_medium">Medium</string>
+    <string name="size_large">Large</string>
+    <string name="preview_label">Preview</string>
+    <string name="preview_text">The universe is vast and full of wonders.</string>
+    <string name="saved_message">Preferences saved</string>
+</resources>
